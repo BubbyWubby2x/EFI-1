@@ -1,9 +1,3 @@
-#!/usr/bin/env python3
-"""Create Profile.h (encoded channel only — no plaintext in the header).
-
-Plaintext UEFI variable name goes only to --meta (gitignored).
-GUID is the standard EFI_GLOBAL_VARIABLE.
-"""
 import argparse
 import os
 import secrets
